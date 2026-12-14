@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+The consulting site is intentionally a single-page marketing experience with in-page anchor navigation; keep reusable presentation pieces in `src/components/site/` so the homepage remains easy to scan.
