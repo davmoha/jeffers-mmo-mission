@@ -1,8 +1,6 @@
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoAsset from "@/assets/jeffers-mmo-logo.webp.asset.json";
-
 const navigation = [
   { label: "Services", href: "#services" },
   { label: "Approach", href: "#approach" },
@@ -26,10 +24,10 @@ export function SiteHeader() {
       <div className="site-container flex h-[5.25rem] items-center justify-between gap-5">
         <a href="#top" aria-label="Jeffers MMO Consulting home" className="shrink-0 rounded-md">
           <img
-            src={logoAsset.url}
+            src="/jeffers-mmo-logo.webp"
             alt="Jeffers MMO Consulting — Process, Budget, Evaluation"
-            width={1200}
-            height={419}
+            width={1040}
+            height={385}
             className="h-auto w-[11.5rem] sm:w-[13.5rem]"
             fetchPriority="high"
           />
