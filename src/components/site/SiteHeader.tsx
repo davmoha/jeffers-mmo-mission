@@ -1,7 +1,7 @@
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoAsset from "@/assets/jeffers-mmo-logo.webp.asset.json";
+import logoAsset from "@/public/favicon.png";
 
 const navigation = [
   { label: "Services", href: "#services" },
