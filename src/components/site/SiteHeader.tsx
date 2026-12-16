@@ -1,8 +1,6 @@
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoAsset from "@/public/favicon.png";
-
 const navigation = [
   { label: "Services", href: "#services" },
   { label: "Approach", href: "#approach" },
@@ -26,11 +24,11 @@ export function SiteHeader() {
       <div className="site-container flex h-[5.25rem] items-center justify-between gap-5">
         <a href="#top" aria-label="Jeffers MMO Consulting home" className="shrink-0 rounded-md">
           <img
-            src={logoAsset.url}
+            src="/favicon.png"
             alt="Jeffers MMO Consulting — Process, Budget, Evaluation"
-            width={1200}
-            height={419}
-            className="h-auto w-[11.5rem] sm:w-[13.5rem]"
+            width={64}
+            height={64}
+            className="h-14 w-14 sm:h-16 sm:w-16"
             fetchPriority="high"
           />
         </a>
