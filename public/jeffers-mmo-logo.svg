@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="252" viewBox="0 0 720 252" role="img" aria-labelledby="title desc">
+  <title id="title">Jeffers MMO Consulting</title>
+  <desc id="desc">Jeffers MMO Consulting logo with process, budget, and evaluation</desc>
+  <g fill="none" stroke="#b8892f" stroke-width="8">
+    <circle cx="126" cy="126" r="78"/>
+    <path d="M126 48v156M48 126h156"/>
+  </g>
+  <circle cx="126" cy="126" r="12" fill="#b8892f"/>
+  <g fill="#17263b" font-family="Georgia, 'Times New Roman', serif">
+    <text x="232" y="112" font-size="76" font-weight="700" letter-spacing="2">JEFFERS</text>
+    <text x="232" y="169" font-size="54" font-weight="700" letter-spacing="10">MMO</text>
+  </g>
+  <text x="232" y="207" fill="#647184" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="5">CONSULTING</text>
+</svg>
